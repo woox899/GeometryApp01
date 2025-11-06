@@ -1,8 +1,8 @@
 package com.geometry.app;
 
-import com.geomerty.threed.Cube;
-import com.geomerty.threed.Sphere;
-import com.geomerty.threed.ThreeDimensionalShape;
+import com.geometry.threed.Cube;
+import com.geometry.threed.Sphere;
+import com.geometry.threed.ThreeDimensionalShape;
 import com.geometry.shapes.Circle;
 import com.geometry.shapes.Rectangle;
 import com.geometry.shapes.Shape;
